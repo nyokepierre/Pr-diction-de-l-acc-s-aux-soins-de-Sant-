@@ -1,0 +1,199 @@
+{
+  "feature_order": [
+    "Commune",
+    "Zone_residence",
+    "Latitude",
+    "Longitude",
+    "Sexe_repondant",
+    "Age_repondant",
+    "Situation_matrimoniale",
+    "Instruction_repondant",
+    "Instruction_conjoint",
+    "Activite_principale",
+    "Revenu_regulier",
+    "Taille_menage",
+    "Enfants_moins_5ans",
+    "Personnes_60ans_plus",
+    "Personnes_activite_remuneree",
+    "Revenu_mensuel_menage",
+    "Depense_alimentation",
+    "Depense_transport",
+    "Depense_education",
+    "Source_eau",
+    "Eau_potable_reguliere",
+    "Type_toilettes",
+    "Salubrite_environnement"
+  ],
+  "categories": {
+    "Commune": [
+      "Limete",
+      "Masina",
+      "Bumbu",
+      "Mont-Ngafula",
+      "Ngiri-Ngiri",
+      "Nsele",
+      "Ngaliema",
+      "Kimbanseke",
+      "Ndjili",
+      "Lemba",
+      "Bandalungwa",
+      "Lingwala",
+      "Kinshasa",
+      "Kasa-Vubu",
+      "Selembao",
+      "Barumbu",
+      "Kintambo",
+      "Matete",
+      "Gombe",
+      "Kisenso",
+      "Ngaba",
+      "Makala",
+      "Maluku",
+      "Kalamu"
+    ],
+    "Zone_residence": [
+      "Zone centrale",
+      "Zone semi-périphérique",
+      "Zone périphérique"
+    ],
+    "Sexe_repondant": [
+      "Masculin",
+      "Féminin"
+    ],
+    "Age_repondant": [
+      "Moins de 25 ans",
+      "25–34 ans",
+      "55–64 ans",
+      "45–54 ans",
+      "35–44 ans",
+      "65 ans et plus"
+    ],
+    "Situation_matrimoniale": [
+      "Célibataire",
+      "Marié(e)",
+      "Union libre",
+      "Divorcé(e)/séparé(e)",
+      "Veuf/veuve"
+    ],
+    "Instruction_repondant": [
+      "Supérieur/universitaire",
+      "Secondaire",
+      "Aucun",
+      "Primaire"
+    ],
+    "Instruction_conjoint": [
+      "Non applicable",
+      "Supérieur/universitaire",
+      "Secondaire",
+      "Aucun",
+      "Primaire"
+    ],
+    "Activite_principale": [
+      "Étudiant",
+      "Salarié du secteur privé",
+      "Commerçant",
+      "Sans emploi",
+      "Salarié du secteur public",
+      "Indépendant/entrepreneur",
+      "Retraité",
+      "Ménagère",
+      "Travail journalier/informel"
+    ],
+    "Revenu_regulier": [
+      "Oui",
+      "Non"
+    ],
+    "Taille_menage": [
+      "3–4 personnes",
+      "7 personnes et plus",
+      "5–6 personnes",
+      "1–2 personnes"
+    ],
+    "Enfants_moins_5ans": [
+      "Aucun",
+      "Deux enfants",
+      "Un enfant",
+      "Trois enfants et plus"
+    ],
+    "Personnes_60ans_plus": [
+      "Aucune",
+      "Une personne",
+      "Deux personnes",
+      "Trois personnes et plus"
+    ],
+    "Personnes_activite_remuneree": [
+      "Deux personnes",
+      "Trois personnes et plus",
+      "Une personne",
+      "Aucune"
+    ],
+    "Revenu_mensuel_menage": [
+      "Ne sait pas/refus",
+      "100–199 USD",
+      "200–299 USD",
+      "300–499 USD",
+      "Moins de 100 USD",
+      "500 USD et plus"
+    ],
+    "Depense_alimentation": [
+      "200 000–299 999 FC",
+      "300 000 FC et plus",
+      "Moins de 100 000 FC",
+      "100 000–199 999 FC"
+    ],
+    "Depense_transport": [
+      "20 000–49 999 FC",
+      "100 000 FC et plus",
+      "Moins de 20 000 FC",
+      "50 000–99 999 FC"
+    ],
+    "Depense_education": [
+      "100 000–199 999 FC",
+      "Aucune",
+      "200 000 FC et plus",
+      "50 000–99 999 FC",
+      "Moins de 50 000 FC"
+    ],
+    "Source_eau": [
+      "Robinet dans la parcelle",
+      "Forage/puits aménagé",
+      "Rivière/source naturelle",
+      "Robinet public",
+      "Puits non aménagé",
+      "Eau achetée auprès des revendeurs"
+    ],
+    "Eau_potable_reguliere": [
+      "Oui",
+      "Non"
+    ],
+    "Type_toilettes": [
+      "Latrines améliorées",
+      "Toilettes modernes avec chasse d’eau",
+      "Toilettes partagées",
+      "Latrines simples",
+      "Aucun dispositif"
+    ],
+    "Salubrite_environnement": [
+      "Très propre",
+      "Propre",
+      "Insalubre",
+      "Moyennement propre",
+      "Très insalubre"
+    ]
+  },
+  "numeric_ranges": {
+    "Latitude": {
+      "min": -4.45183,
+      "max": -4.0486167,
+      "default": -4.376805
+    },
+    "Longitude": {
+      "min": 15.2471393,
+      "max": 16.20063,
+      "default": 15.315671949999999
+    }
+  },
+  "threshold": 0.5,
+  "model_name": "Random Forest optimisé",
+  "target_definition": "Probabilité prédite d'accessibilité structurelle/potentielle aux soins"
+}
